@@ -1,0 +1,10 @@
+# Java build products
+*.class
+out/
+build/
+
+# Local IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
